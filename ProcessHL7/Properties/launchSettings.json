@@ -1,9 +1,0 @@
-{
-  "profiles": {
-    "ProcessHL7": {
-      "commandName": "Project",
-      "commandLineArgs": "--port 7140",
-      "launchBrowser": false
-    }
-  }
-}
