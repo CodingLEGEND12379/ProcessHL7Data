@@ -1,9 +1,0 @@
-{
-  "IsEncrypted": false,
-  "Values": {
-    "APP_KIND": "workflowapp",
-    "ProjectDirectoryPath": "c:\\ProcessHL7Data\\ProcessHL7",
-    "FUNCTIONS_WORKER_RUNTIME": "node",
-    "AzureWebJobsSecretStorageType": "Files"
-  }
-}
